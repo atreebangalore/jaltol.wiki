@@ -41,6 +41,7 @@ Welcome to the ruralwater wiki!
 
 # Notes
 [2021-02-08](https://github.com/atreebangalore/ruralwater/wiki/2021-02-08) : First look at Plugin UI, Imports Vector (Village boundaries) from local storage
+
 [2021-02-15](https://github.com/atreebangalore/ruralwater/wiki/2021-02-15) : Raster import (from GEE) feature implemented
 
 
