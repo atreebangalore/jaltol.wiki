@@ -32,7 +32,7 @@ Welcome to the ruralwater wiki!
 |                            |  Compute statistic requested by user input             | ❌ |
 |  CSV : Census              |  Import csv <file> from cloud storage                  | ✅ |
 |                            |  Import csv <database> from cloud storage              |    |
-|                            |  Compute statistic requested by user input             | ❌ |
+|                            |  Compute statistic requested by user input             | ✅ |
 |  CSV : WRIS                |  Implement User authentication                         | ❌ |
 |                            |  Import single station data requested by user input    | ❌ |
 |                            |  Pre process imported data                             | ❌ |
