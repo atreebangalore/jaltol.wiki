@@ -20,9 +20,9 @@ Welcome to the ruralwater wiki!
 |                            |  Implement filter logic State>District>Block>Village   | ✅ |
 |                            |  Zoom to selected village                              | ✅ |
 |                            |  Implement filter logic based on AOI                   | ❌ |
-|                            |  Import shapefile from cloud storage                   | ❌ |
-|                            |  Import shapefile as WFS                               |  |
-|                            |  Import boundaries from PostgreSQL/PostGIS database    |  |
+|                            |  Import boundaries <file> from cloud storage           | ❌ |
+|                            |  Import boundaries <database> PostgreSQL/PostGIS       |    |
+|                            |  Import boundaries <database> via WFS API (Geoserver)  |    |
 | Raster: LULC               |  add dependencies for GEE API                          | ✅ |
 |                            |  host LULC on GEE                                      | ✅ |
 |                            |  implement raster import from GEE                      | ✅ |
@@ -30,8 +30,8 @@ Welcome to the ruralwater wiki!
 |  CSV : IMD                 |  Import csv from cloud storage                         | ✅ |
 |                            |  Import csv from cloud database                        |    |
 |                            |  Compute statistic requested by user input             | ❌ |
-|  CSV : Census              |  Import csv from cloud storage                         | ❌ |
-|                            |  Import csv from cloud database                        |    |
+|  CSV : Census              |  Import csv <file> from cloud storage                  | ✅ |
+|                            |  Import csv <database> from cloud storage              |    |
 |                            |  Compute statistic requested by user input             | ❌ |
 |  CSV : WRIS                |  Implement User authentication                         | ❌ |
 |                            |  Import single station data requested by user input    | ❌ |
