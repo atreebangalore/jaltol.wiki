@@ -1,4 +1,7 @@
-Welcome to the ruralwater wiki!
+Welcome to the jaltol wiki!
+this wiki is a work-in-progress and has last been updated a while ago.
+we will post more recent update on the plugin before it's launch on Nov 30th, 2021
+
 # Roadmap
 * MVP: QGIS Plugin
   * Import Vectors (Village boundaries) from Cloud (GCP) > QGIS Desktop
